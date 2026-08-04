@@ -3,21 +3,19 @@ const siteContent = {
   heroTitle: "Perhaps you have always carried more wisdom than you realised.",
   heroSubtitle:
     "This space is being shaped as a quiet home for philosophy, reflection, and work that helps people trust themselves more deeply.",
-  philosophyTitle: "We do not need to be fixed.",
-  philosophySubheading: "We need to be remembered.",
+  philosophyTitle: "Clarity before certainty",
+  philosophySubheading:
+    "Reflection, self-trust and courageous action aren't separate stages. They move together, or not at all.",
   philosophyText:
-    "The work begins with the belief that every person already possesses an inner core of wisdom. What is needed is space, reflection and the courage to listen more closely.",
+    "This work isn't about fixing people — it's about helping them remember what was already there.",
   philosophyQuote:
     "A quiet conviction, made visible.",
   forAudience: [
-    "People who feel successful yet disconnected.",
-    "People who think deeply and sense there is another way of living.",
-    "People who are ready to take responsibility for what they discover."
+    "People ready to sit with a question instead of rushing past it.",
+    "People who trust that their own clarity, once found, will hold more weight than anyone else's advice."
   ],
   notForAudience: [
-    "People looking for a quick fix or motivational hype.",
-    "Anyone seeking someone to give them answers.",
-    "Visitors who want dependency rather than self-leadership."
+    "Those looking for a quick fix, a formula, or someone to hand them a version of themselves to become."
   ],
   approach: [
     { title: "Inner clarity", text: "Create space for reflection so people can hear what has long been waiting to be heard." },
