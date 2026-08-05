@@ -361,6 +361,12 @@ footer {
   color: var(--muted);
 }
 
+.fine-print {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
 @media (max-width: 720px) {
   .hero-content,
   .intro-grid,
