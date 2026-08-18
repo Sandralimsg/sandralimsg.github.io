@@ -26,8 +26,13 @@ body {
   background: linear-gradient(180deg, #fcfaf7 0%, var(--bg) 100%);
 }
 
+a {
+  color: var(--accent-dark);
+}
+
 img {
   max-width: 100%;
+  display: block;
 }
 
 h1,
@@ -88,22 +93,17 @@ h3 {
 }
 
 .hero-copy h1 {
-  font-size: clamp(2.3rem, 4.4vw, 3.5rem);
+  font-size: clamp(2.4rem, 4.5vw, 3.6rem);
   line-height: 1.05;
-  margin: 0 0 16px;
-}
-
-.hero-copy p {
-  font-size: 1.06rem;
+  margin: 0;
   max-width: 720px;
-  color: rgba(255, 255, 255, 0.86);
 }
 
 .eyebrow,
 .section-kicker,
 .panel-label {
   text-transform: uppercase;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.22em;
   font-size: 0.76rem;
   font-weight: 700;
   margin-bottom: 10px;
@@ -119,8 +119,8 @@ h3 {
 .btn {
   display: inline-block;
   padding: 12px 18px;
-  text-decoration: none;
   border-radius: 999px;
+  text-decoration: none;
   font-weight: 700;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -152,6 +152,10 @@ h3 {
 .hero-panel ul {
   margin: 0;
   padding-left: 18px;
+}
+
+.hero-panel li {
+  margin-bottom: 6px;
 }
 
 main {
@@ -188,8 +192,9 @@ main {
 
 .section-heading p,
 .section-copy p,
-.contact-card p {
-  margin: 0;
+.contact-card p,
+.panel p,
+.panel li {
   color: var(--muted);
 }
 
@@ -201,13 +206,13 @@ main {
   font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   font-size: 1.18rem;
   color: var(--accent-dark);
+  display: flex;
+  align-items: center;
+  min-height: 180px;
 }
 
-.quote-signoff {
-  margin-top: 12px;
-  font-family: "Inter", "Segoe UI", Arial, sans-serif;
-  font-size: 0.95rem;
-  color: var(--muted);
+.quote-card p {
+  margin: 0;
 }
 
 .split-grid,
@@ -246,7 +251,6 @@ main {
 .program-includes {
   margin: 12px 0 16px;
   padding-left: 18px;
-  color: var(--muted);
 }
 
 .program-includes li {
@@ -276,7 +280,7 @@ main {
 }
 
 .paynow-section {
-  margin-top: 16px;
+  margin-top: 12px;
 }
 
 .paynow-label {
@@ -287,68 +291,42 @@ main {
 }
 
 .qr-placeholder {
-  width: 140px;
-  height: 140px;
+  width: 150px;
+  height: 150px;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: #faf8f5;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--muted);
-  font-size: 0.85rem;
-  font-weight: 600;
+  overflow: hidden;
 }
 
 .qr-placeholder img {
   width: 100%;
   height: 100%;
-  border-radius: 10px;
   object-fit: contain;
+}
+
+.subtext {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.single-session {
+  margin-top: 14px;
+  font-size: 0.875rem;
+  color: var(--muted);
 }
 
 .panel ul {
   margin: 0;
   padding-left: 18px;
-  color: var(--muted);
 }
 
 .panel li + li {
   margin-top: 8px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-}
-
-.card {
-  padding: 18px;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  background: #fffdfa;
-}
-
-.card h3 {
-  margin-top: 0;
-  margin-bottom: 8px;
-}
-
-.article-list {
-  display: grid;
-  gap: 12px;
-}
-
-.article-item {
-  padding: 16px 18px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: #fffdfa;
-}
-
-.article-item h3 {
-  margin: 0 0 6px;
 }
 
 .contact-card {
