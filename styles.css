@@ -72,6 +72,21 @@ h3 {
   z-index: 2;
 }
 
+.top-nav ul {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.top-nav li {
+  margin: 0;
+}
+
 .top-nav a {
   color: #fdfbf8;
   text-decoration: none;
@@ -79,6 +94,12 @@ h3 {
   padding: 8px 12px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.12);
+}
+
+.top-nav .nav-cta {
+  background: #fdfbf8;
+  color: var(--accent-dark);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
 .hero-content {
