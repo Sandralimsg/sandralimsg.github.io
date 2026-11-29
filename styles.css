@@ -415,7 +415,7 @@ footer {
 .contact-card h2 {
   max-width: 760px;
   margin: 0 auto 14px;
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
   line-height: 1.15;
 }
 
