@@ -345,11 +345,43 @@ footer {
   margin-top: 0.5rem;
 }
 
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #fffdfa 0%, #fdf7f0 100%);
+}
+
+.testimonial blockquote {
+  margin: 0 0 20px;
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 1.02rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+
+.testimonial-name {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.testimonial-name strong {
+  color: var(--accent-dark);
+}
+
 @media (max-width: 720px) {
   .hero-content,
   .intro-grid,
   .split-grid,
-  .coaching-grid {
+  .coaching-grid,
+  .testimonials-grid {
     grid-template-columns: 1fr;
   }
 
