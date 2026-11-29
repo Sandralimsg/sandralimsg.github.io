@@ -435,6 +435,91 @@ footer {
   font-size: 0.9rem;
 }
 
+.investment-grid {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.investment-price {
+  padding: 28px 32px;
+  border-left: 1px solid var(--border);
+}
+
+.investment-price h3,
+.investment-details h3 {
+  margin: 0 0 18px;
+  font-size: 1.1rem;
+  color: var(--accent-dark);
+}
+
+.investment-amount {
+  margin: 0;
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(3.2rem, 7vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--accent-dark);
+}
+
+.investment-detail {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.investment-details ul {
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.investment-details li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.investment-details li:first-child {
+  padding-top: 0;
+}
+
+.discovery-copy {
+  max-width: 620px;
+}
+
+.discovery-copy p {
+  margin: 0 0 12px;
+}
+
+.discovery-copy .btn {
+  margin-top: 8px;
+}
+
+.contact-card {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.contact-card h2 {
+  max-width: 760px;
+  margin: 0 auto 14px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.contact-card p {
+  max-width: 620px;
+  margin: 8px auto;
+}
+
+.contact-card .btn {
+  margin-top: 14px;
+  background: var(--accent-dark);
+  color: #fdfbf8;
+}
+
 @media (max-width: 720px) {
   .hero-content,
   .intro-grid,
@@ -446,5 +531,16 @@ footer {
 
   .section {
     padding: 22px;
+  }
+
+  .investment-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .investment-price {
+    padding: 20px 0 24px;
+    border-left: 0;
+    border-bottom: 1px solid var(--border);
   }
 }
