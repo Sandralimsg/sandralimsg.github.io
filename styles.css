@@ -430,6 +430,13 @@ footer {
   color: #fdfbf8;
 }
 
+.testimonial-headline {
+  margin: 0 0 18px;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.2;
+  color: var(--accent-dark);
+}
+
 @media (max-width: 720px) {
   .hero-content,
   .intro-grid,
