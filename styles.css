@@ -185,9 +185,11 @@ main {
 
 .section-heading h2,
 .section-copy h2,
-.contact-card h2 {
-  margin: 0 0 8px;
+.contact-card h2,
+.investment-section h2,
+.testimonial-headline {
   font-size: 1.8rem;
+  line-height: 1.15;
 }
 
 .section-heading p,
@@ -450,6 +452,12 @@ footer {
   font-size: clamp(1.8rem, 3vw, 2.5rem);
   line-height: 1.2;
   color: var(--accent-dark);
+}
+
+.section h2,
+.testimonial-headline {
+  font-size: 1.8rem;
+  line-height: 1.15;
 }
 
 @media (max-width: 720px) {
