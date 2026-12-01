@@ -466,6 +466,16 @@ footer {
   line-height: 1.15;
 }
 
+.testimonial blockquote {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.testimonial-name {
+  margin-left: 0;
+  text-align: left;
+}
+
 @media (max-width: 720px) {
   .hero-content,
   .intro-grid,
