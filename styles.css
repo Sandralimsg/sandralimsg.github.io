@@ -476,6 +476,11 @@ footer {
   text-align: left;
 }
 
+.session-btn {
+  background: #bfcbb7;
+  color: var(--accent-dark);
+}
+
 @media (max-width: 720px) {
   .hero-content,
   .intro-grid,
