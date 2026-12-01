@@ -362,7 +362,8 @@ footer {
 .investment-price h3,
 .investment-details h3 {
   margin: 0 0 18px;
-  font-size: 1.1rem;
+  font-size: 1.8rem;
+  line-height: 1.15;
   color: var(--accent-dark);
 }
 
