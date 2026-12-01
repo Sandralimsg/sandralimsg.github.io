@@ -349,7 +349,7 @@ footer {
 
 .investment-grid {
   display: grid;
-  grid-template-columns: 0.75fr 1.25fr;
+  grid-template-columns: 1.45fr 0.55fr;
   gap: 48px;
   align-items: start;
 }
@@ -380,6 +380,11 @@ footer {
   margin: 12px 0 0;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.investment-details {
+  padding-top: 0;
+  padding-left: 0;
 }
 
 .investment-details ul {
