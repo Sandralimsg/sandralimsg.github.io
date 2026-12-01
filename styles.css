@@ -369,9 +369,9 @@ footer {
 .investment-amount {
   margin: 0;
   font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
-  font-size: clamp(3.2rem, 7vw, 5rem);
-  line-height: 1;
-  letter-spacing: -0.04em;
+  font-size: 1.8rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   color: var(--accent-dark);
 }
 
