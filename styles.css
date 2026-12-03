@@ -45,20 +45,16 @@ h3 {
 .hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #243126 0%, #4b5e4d 45%, #7a6753 100%);
-  color: #fdfbf8;
+  background: #f4e5c7 url("hero-artwork.svg") center / cover no-repeat;
+  color: var(--text);
   padding: 24px 24px 72px;
+  background-size: 100% auto;
+  background-position: top center;
+  background-repeat: no-repeat;
 }
 
 .hero::before {
-  content: "";
-  position: absolute;
-  inset: auto -100px -90px auto;
-  width: 300px;
-  height: 300px;
-  background: rgba(255, 255, 255, 0.16);
-  border-radius: 50%;
-  filter: blur(8px);
+  content: none;
 }
 
 .top-nav {
@@ -73,12 +69,12 @@ h3 {
 }
 
 .top-nav a {
-  color: #fdfbf8;
+  color: var(--accent-dark);
   text-decoration: none;
   font-weight: 600;
   padding: 8px 12px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.56);
 }
 
 .hero-content {
@@ -136,17 +132,17 @@ h3 {
 }
 
 .btn-secondary {
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  color: #fdfbf8;
-  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(63, 47, 36, 0.35);
+  color: var(--accent-dark);
+  background: rgba(255, 255, 255, 0.42);
 }
 
 .hero-panel {
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 252, 244, 0.62);
+  border: 1px solid rgba(63, 47, 36, 0.16);
   border-radius: 18px;
   padding: 20px;
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(4px);
 }
 
 .hero-panel ul {
@@ -482,6 +478,12 @@ footer {
 }
 
 @media (max-width: 720px) {
+  .hero {
+    background-size: 100% auto;
+    background-position: top center;
+    background-repeat: no-repeat;
+  }
+
   .hero-content,
   .intro-grid,
   .split-grid,

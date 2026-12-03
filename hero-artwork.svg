@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 768" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="110" y1="0" x2="1840" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2dfb9"/>
+      <stop offset=".48" stop-color="#fff3dc"/>
+      <stop offset="1" stop-color="#ead4ac"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(1170 520 -315 708 980 310)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff9e9" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#f7e7c9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a19a63"/>
+      <stop offset=".52" stop-color="#737849"/>
+      <stop offset="1" stop-color="#4f5c3a"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="12"/>
+      <feColorMatrix values=".32 0 0 0 .58 .32 0 0 0 .48 .32 0 0 0 .32 0 0 0 .08 0"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <g id="oliveLeaf">
+      <path d="M0 0C-34-18-60-49-69-87c39 10 69 37 81 74C18 23-5 50-42 68c3-30 17-52 42-68Z" fill="url(#leaf)"/>
+      <path d="M-61-78 3 6" stroke="#d7ce9e" stroke-opacity=".64" stroke-width="2"/>
+    </g>
+    <g id="softLeaf">
+      <path d="M0 0C-31-15-51-40-58-73c34 8 58 31 69 62C17 16-4 39-35 54c4-23 16-41 35-54Z" fill="#687044" fill-opacity=".18"/>
+    </g>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h2048v768H0z"/>
+  <path fill="url(#light)" d="M0 0h2048v768H0z"/>
+  <path fill="#79633d" fill-opacity=".12" filter="url(#grain)" d="M0 0h2048v768H0z"/>
+  <g transform="translate(0 -320)">
+  <g opacity=".18" filter="url(#softShadow)" stroke="#574f32" stroke-linecap="round">
+    <path d="M-105-50C148 63 286 221 556 397" stroke-width="13"/>
+    <path d="M70 57 42 345M190 117 312 424M329 216 568 502M468 303 771 518M267 171 433-13M386 268 642 111" stroke-width="7"/>
+  </g>
+  <g stroke="#6e7045" stroke-linecap="round" stroke-width="5">
+    <path d="M-114-34C112 76 274 225 555 402"/>
+    <path d="M43 47 28 319M170 112 292 399M305 206 523 467M439 293 714 503M245 166 410 15M365 251 595 119M92 75-12 214M211 143 179 370M355 239 471 87M494 359 671 266" stroke-width="3"/>
+  </g>
+  <g>
+    <use href="#oliveLeaf" transform="translate(27 322) rotate(-150) scale(.91)"/>
+    <use href="#oliveLeaf" transform="translate(49 324) rotate(22) scale(.83)"/>
+    <use href="#oliveLeaf" transform="translate(110 95) rotate(-145) scale(.85)"/>
+    <use href="#oliveLeaf" transform="translate(150 112) rotate(28) scale(.78)"/>
+    <use href="#oliveLeaf" transform="translate(207 149) rotate(-142) scale(.82)"/>
+    <use href="#oliveLeaf" transform="translate(242 172) rotate(25) scale(.88)"/>
+    <use href="#oliveLeaf" transform="translate(294 205) rotate(-145) scale(.76)"/>
+    <use href="#oliveLeaf" transform="translate(327 221) rotate(27) scale(.9)"/>
+    <use href="#oliveLeaf" transform="translate(384 264) rotate(-141) scale(.9)"/>
+    <use href="#oliveLeaf" transform="translate(419 285) rotate(27) scale(.78)"/>
+    <use href="#oliveLeaf" transform="translate(475 347) rotate(-139) scale(.84)"/>
+    <use href="#oliveLeaf" transform="translate(504 369) rotate(31) scale(.81)"/>
+    <use href="#oliveLeaf" transform="translate(38 57) rotate(-52) scale(.78)"/>
+    <use href="#oliveLeaf" transform="translate(410 20) rotate(-72) scale(.68)"/>
+    <use href="#oliveLeaf" transform="translate(595 121) rotate(-62) scale(.74)"/>
+    <use href="#oliveLeaf" transform="translate(670 268) rotate(-70) scale(.66)"/>
+  </g>
+  <g opacity=".42">
+    <use href="#softLeaf" transform="translate(564 405) rotate(36) scale(1.1)"/>
+    <use href="#softLeaf" transform="translate(714 505) rotate(35) scale(.85)"/>
+    <use href="#softLeaf" transform="translate(28 319) rotate(-150) scale(.85)"/>
+  </g>
+  </g>
+</svg>
