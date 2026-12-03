@@ -45,7 +45,7 @@ h3 {
 .hero {
   position: relative;
   overflow: hidden;
-  background: #f4e5c7 url("hero-artwork.svg") center / cover no-repeat;
+  background: #f4e5c7 url("hero-artwork.svg?v=hero-clean-2") center / cover no-repeat;
   color: var(--text);
   padding: 24px 24px 72px;
   background-size: 100% auto;
